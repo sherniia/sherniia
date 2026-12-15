@@ -1,5 +1,5 @@
 - 👋 Hi, I’m Aias!
-- 👀 I’m interested in machine learning, computer vision, statistical modeling, astrophysics, martial arts, music and fitness!
+- 👀 I’m interested in machine learning, computer vision, statistical modeling, philosophy and astrophysics!
 - 📫 Reach me on [LinkedIn](www.linkedin.com/in/sherniiazov)
 
 
